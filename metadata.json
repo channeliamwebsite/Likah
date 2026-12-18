@@ -1,0 +1,6 @@
+{
+  "name": "LIKAH Design Studio",
+  "description": "Multidisciplinary architecture, interior design, construction, landscaping, custom furniture, and bespoke furnishings studio in Kerala, India.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
